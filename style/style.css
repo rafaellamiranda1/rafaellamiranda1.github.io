@@ -24,10 +24,18 @@ body {
     line-height: 1.6;
 }
 
-h1,
-h2,
-h3 {
-    color: #FFF7D6;
+h2{
+    text-align: center;
+    font-family: Belgiano;
+    color: #2a1b10;
+    letter-spacing: 1px;
+    padding-bottom: 35px;
+}
+
+h2 span{
+    font-family: Halimun;
+    color: #2A1B10;
+
 }
 
 .texto-principal {
@@ -175,23 +183,26 @@ pre {
 .titulo-secao {
     margin-bottom: 32px;
     padding-left: 12px;
-    border-left: 5px solid rgb(123, 82, 82);
     border-radius: 5px;
 
 }
+
+
+
 
 .grade-cards {
     display: grid;
     gap: 24px
 }
-
+ 
 .card {
     padding: 24px;
-    background-color: rgb(230, 217, 217);
-    border: 1px solid rgb(203, 174, 174);
+    background-color: #E9DFD8;
     border-radius: 10px;
     box-shadow: 0 10px 20px rgba(20, 45, 70, 0.08);
 }
+
+
 
 .lista-tecnologias {
     display: inline-block;
@@ -199,6 +210,7 @@ pre {
     list-style: none;
     padding: 0;
     margin: 0;
+    
 
 }
 
@@ -211,10 +223,12 @@ pre {
     border-radius: 999px;
 }
 
+
 .rodape {
+    color: #F9f5f0;
     margin-top: 40px;
     padding: 25px;
-    background-color: rgb(203, 174, 174);
+    background-color: #2A1B10;
     text-align: center;
 }
 

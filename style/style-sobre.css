@@ -1,3 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: Halimun;
+    src: url(../fontes/Halimun.ttf);
+}
+
+@font-face {
+    font-family: Belgiano;
+    src: url(../fontes/Belgiano\ Serif\ 2.ttf);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    background-color: #F9f5f0;
+    color: #2a1b10;
+    font-family: 'Montserrat';
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h2{
+    text-align: center;
+    font-family: Belgiano;
+    color: #2a1b10;
+    letter-spacing: 1px;
+    padding-bottom: 35px;
+}
+
+h2 span{
+    font-family: Halimun;
+    color: #2A1B10;
+
+}
+
+.texto-principal {
+    font-family: 'Cinzel';
+    margin-bottom: 5px;
+    margin-top: 5px;
+    padding-left: 420px;
+    text-align: center;
+    text-align: left;
+
+    font-weight: 800;
+    font-size: 80px;
+    letter-spacing: 2px;
+    line-height: 1;
+    display: block;
+}
+
+.texto-segundario {
+    font-family: 'Halimun';
+
+    font-size: 55px;
+    position: absolute;
+    padding: 1px 500px;
+    padding-left: 490px;
+}
+
+h2 {
+    font-size: 26px;
+
+}
+
+h3 {
+    font-size: 20px;
+}
+
+a {
+    color: rgb(123, 82, 82);
+}
+
+code,
+pre {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cabecalho {
+    background-color: #F0e8e2;
+    padding: 10px 50px 20px 50px;
+}
+
+.container-cabecalho {
+    background-color: #F0e8e2;
+    padding: 50px 100px;
+
+}
+
+.subtitulo {
+    color: #2a1b10ae;
+    font-size: 13px;
+    text-align: center;
+    padding-top: 105px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.subtitulo-dois {
+    color: #2a1b1085;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.menu-titulo {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #675B51;
+    padding: 8px 24px;
+    border-radius: 20px;
+    color: #F0e8e2;
+    font-size: 13px;
+    letter-spacing: 3px;
+    box-shadow: 0 4px 10px rgba(42, 27, 16, 0.25);
+
+}
+
+.menu-botoes {
+    list-style: none;
+    display: flex;
+    padding-left: 90px;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+
+.header-nav {
+    display: inline-block;
+    margin-left: 45%;
+    height: 100%;
+    
+}
+
+.header-nav ul {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+}
+
+.header-nav li {
+    list-style: 0;
+    display: inline-block;
+    margin: 15px 15px 10px 0;
+    padding: 14px;
+}
+
+.header-nav a {
+    color: #2a1b10;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 3px;
+    transition: color .3s linear;
+    
+}
+
+.header-nav a:hover {
+    background-color: #2a1b10;
+    padding: 10px;
+    border-radius: 20px;
+    transition: 0.7s;
+    color: white;
+}
+
 .tabela-conhecimentos{
     width: 100%;
 
@@ -35,4 +211,16 @@
     background-color: rgb(230, 217, 217);
     border: 1px solid rgb(172, 142, 147);
     border-radius: 8px;
+}
+
+.rodape {
+    color: #F9f5f0;
+    margin-top: 40px;
+    padding: 25px;
+    background-color: #2A1B10;
+    text-align: center;
+}
+
+.rodape address {
+    font-style: normal;
 }
