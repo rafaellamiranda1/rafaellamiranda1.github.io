@@ -4,32 +4,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style/style-contato.css">
-    <link rel="stylesheet" href="../style/style.css">
     <title>Contato | Rafaella</title>
+    <link rel="stylesheet" href="../style/style-contato.css">
 </head>
 
 <body>
-    <header class="cabecalho">
-        <div class="container">
-            <p class="etiqueta">Portifólio</p>
-
-            <h1>Rafaella Miranda</h1>
-
-            <p class="subtitulo">
-                Estudante de Desenvolvimento de Sistemas no Senai
-            </p>
-
-            <nav class="meu-principal">
-                <ul class="menu-lista">
+    <div class="principal">
+        <header class="header-top">
+            <nav class="header-nav">
+                <ul>
                     <li><a class="menu-link" href="../index.html">Home</a></li>
-                    <li><a class="menu-link" href="./sobre.html">Sobre</a></li>
-                    <li><a class="menu-link" href="./projetos.html">Projetos</a></li>
-                    <li><a class="menu-link" href="./contato.html">Contato</a></li>
+                    <li><a class="menu-link" href="./sobre.html">About</a></li>
+                    <li><a class="menu-link" href="./projetos.html">Projects</a></li>
+                    <li><a class="menu-link" href="./contato.html">Contact</a></li>
                 </ul>
             </nav>
-        </div>
-    </header>
+        </header>
+    </div>
+
+    <div class="container-cabecalho">
+        <span class="texto-principal">Rafaella</span>
+        <span class="texto-segundario">Miranda</span>
+
+
+        <p class="subtitulo">
+            Portifólio Profissional
+        </p>
+
+        <p class="subtitulo-dois">Estudante de desenvolvimento de sistemas SESI-SENAI</p>
+    </div>
+
 
     <main class="container">
         <section class="secao">
@@ -95,7 +99,7 @@
 
                     <label for="academico">Acadêmico</label>
                 </fieldset>
-                
+
                 <fieldset>
                     <legend>Preferências</legend>
 
@@ -130,7 +134,8 @@
 
                     <div class="campo-formulario">
                         <label for="mensagem">Escreva sua mensagem:</label>
-                        <textarea name="mensagem" id="mensagem" rows="8" minlength="10" maxlength="1000" placeholder="Escreva aqui..." required></textarea>
+                        <textarea name="mensagem" id="mensagem" rows="8" minlength="10" maxlength="1000"
+                            placeholder="Escreva aqui..." required></textarea>
                     </div>
                 </fieldset>
                 <div class="acoes-formulario">
